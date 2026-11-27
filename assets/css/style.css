@@ -1,0 +1,437 @@
+/* ==========================================================================
+   LIANGYU MA — SIMPLE EDITORIAL PORTFOLIO STYLES
+   ========================================================================== */
+
+:root {
+  --bg-silk: #FAF6F5;
+  --bg-blush: #F4E3E6;
+  --bg-blush-soft: #F9EFF1;
+  --text-espresso: #231F20;
+  --text-muted: #5C5254;
+  --text-light: #8A7D80;
+  --accent-rose: #B86B77;
+  --accent-rose-deep: #964E5A;
+  --hairline: rgba(35, 31, 32, 0.14);
+  --hairline-rose: rgba(184, 107, 119, 0.28);
+
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-silk);
+  color: var(--text-espresso);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  color: var(--text-espresso);
+  line-height: 1.1;
+}
+
+h1 em, h2 em, h3 em {
+  font-style: italic;
+  color: var(--accent-rose-deep);
+}
+
+a {
+  color: var(--text-espresso);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--accent-rose-deep);
+}
+
+/* Remove Bootstrap boxes, shadows, and rounded buttons */
+.btn,
+.form-control,
+.form-select,
+.navbar,
+.navbar-toggler {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background-image: none !important;
+}
+
+/* Top Navigation */
+.editorial-navbar {
+  background-color: var(--bg-silk);
+  border-bottom: 1px solid var(--hairline);
+  padding: 1rem 0;
+}
+
+.navbar-brand-editorial {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--text-espresso) !important;
+}
+
+.editorial-nav-link {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-muted) !important;
+  margin-left: 1.75rem;
+  padding: 0.4rem 0 !important;
+  border-bottom: 1px solid transparent;
+}
+
+.editorial-nav-link:hover,
+.editorial-nav-link.active {
+  color: var(--text-espresso) !important;
+  border-bottom: 1px solid var(--accent-rose-deep);
+}
+
+.navbar-toggler {
+  border: 1px solid var(--hairline) !important;
+  padding: 0.4rem 0.65rem;
+}
+
+.toggler-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 18px;
+}
+
+.toggler-bars span {
+  display: block;
+  height: 1px;
+  width: 100%;
+  background-color: var(--text-espresso);
+}
+
+/* Layout & Labels */
+.section-pad {
+  padding: 4.5rem 0;
+}
+
+.border-hairline-top {
+  border-top: 1px solid var(--hairline);
+}
+
+.border-hairline-bottom {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.bg-blush-soft {
+  background-color: var(--bg-blush-soft);
+}
+
+.small-label {
+  font-size: 0.72rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--accent-rose-deep);
+  display: inline-block;
+  margin-bottom: 0.75rem;
+}
+
+.row-num {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--accent-rose-deep);
+  margin-right: 0.5rem;
+}
+
+.soft-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.75rem;
+  background-color: var(--bg-blush);
+  color: var(--text-espresso);
+  border: 1px solid var(--hairline-rose);
+}
+
+/* Buttons & Links */
+.btn-editorial {
+  display: inline-block;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  padding: 0.8rem 1.6rem;
+  background-color: var(--text-espresso);
+  color: var(--bg-silk);
+  border: 1px solid var(--text-espresso);
+}
+
+.btn-editorial:hover {
+  background-color: var(--accent-rose-deep);
+  border-color: var(--accent-rose-deep);
+  color: var(--bg-silk);
+}
+
+.btn-editorial-outline {
+  display: inline-block;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  padding: 0.8rem 1.6rem;
+  background-color: transparent;
+  color: var(--text-espresso);
+  border: 1px solid var(--text-espresso);
+}
+
+.btn-editorial-outline:hover {
+  background-color: var(--bg-blush);
+  border-color: var(--accent-rose-deep);
+  color: var(--text-espresso);
+}
+
+.editorial-link {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  border-bottom: 1px solid var(--accent-rose);
+  padding-bottom: 2px;
+}
+
+/* Home Hero */
+.hero-section {
+  padding: 4rem 0 4.5rem;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.hero-title {
+  font-size: clamp(2.6rem, 5.5vw, 4.75rem);
+  margin-bottom: 1.25rem;
+}
+
+.hero-text {
+  font-size: 1.02rem;
+  color: var(--text-muted);
+  max-width: 33rem;
+}
+
+.hero-info-bar {
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+  padding: 0.85rem 0;
+  margin: 1.75rem 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.hero-info-bar small {
+  display: block;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--text-light);
+}
+
+.hero-info-bar span {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+}
+
+/* Arched Photo Frame */
+.arch-wrapper {
+  position: relative;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.arch-bg {
+  position: absolute;
+  top: 16px;
+  right: -16px;
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg-blush);
+  border: 1px solid var(--hairline-rose);
+  border-radius: 220px 220px 0 0;
+  z-index: 0;
+}
+
+.arch-photo {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 22%;
+  border-radius: 220px 220px 0 0;
+  border: 1px solid var(--hairline);
+  display: block;
+}
+
+.photo-caption {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 0.65rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+/* Hairline Rows */
+.list-row {
+  border-top: 1px solid var(--hairline);
+  padding: 2rem 0;
+}
+
+.list-row:last-child {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.list-row-date {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent-rose-deep);
+}
+
+.list-row-title {
+  font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+  margin-bottom: 0.3rem;
+}
+
+.list-row-place {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+/* Heili Photo & Simple Fact List */
+.heili-photo {
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 190px 190px 0 0;
+  border: 1px solid var(--hairline-rose);
+  display: block;
+}
+
+.fact-list {
+  border-top: 1px solid var(--hairline);
+}
+
+.fact-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--hairline);
+  gap: 1rem;
+}
+
+.fact-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-light);
+}
+
+.fact-value {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  text-align: right;
+}
+
+/* Page Header */
+.page-header {
+  padding: 3.75rem 0 2.75rem;
+  background-color: var(--bg-blush-soft);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.page-title {
+  font-size: clamp(2.3rem, 4.5vw, 3.8rem);
+  margin-bottom: 0.75rem;
+}
+
+/* Minimal Contact Form */
+.form-label-clean {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.form-input-clean {
+  width: 100%;
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid var(--hairline) !important;
+  padding: 0.6rem 0 !important;
+  font-size: 0.95rem;
+  font-weight: 300;
+  color: var(--text-espresso) !important;
+}
+
+.form-input-clean:focus {
+  outline: none !important;
+  border-bottom: 1px solid var(--accent-rose-deep) !important;
+}
+
+.form-message-box {
+  display: none;
+  margin-top: 1.25rem;
+  padding: 1rem 1.25rem;
+  background-color: var(--bg-blush);
+  border: 1px solid var(--hairline-rose);
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--hairline);
+  padding: 3rem 0 2.25rem;
+  background-color: var(--bg-silk);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 991.98px) {
+  .editorial-nav-link {
+    margin-left: 0;
+    padding: 0.7rem 0 !important;
+    border-bottom: 1px solid var(--hairline);
+  }
+
+  .arch-wrapper {
+    max-width: 320px;
+    margin-top: 2rem;
+  }
+
+  .arch-bg {
+    right: -10px;
+    top: 10px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .section-pad {
+    padding: 3.25rem 0;
+  }
+
+  .hero-info-bar {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .arch-wrapper {
+    max-width: 280px;
+  }
+}
